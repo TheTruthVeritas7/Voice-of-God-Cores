@@ -1,0 +1,505 @@
+{
+  "coloringPages": [
+    {
+      "id": "garden-of-eden",
+      "title": "The Garden of Eden & Tree of Life",
+      "theme": "Peaceful Creation and Abundance",
+      "suggestedColors": [
+        "#4ADE80",
+        "#22C55E",
+        "#FDE047",
+        "#60A5FA",
+        "#A855F7",
+        "#F472B6"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"sky\" d=\"M0,0 H800 V380 Q400,340 0,380 Z\" />\n  <circle id=\"gentle-sun\" cx=\"680\" cy=\"110\" r=\"60\" />\n  <path id=\"sun-beam-1\" d=\"M680,30 V10\" />\n  <path id=\"sun-beam-2\" d=\"M760,110 H780\" />\n  <path id=\"sun-beam-3\" d=\"M740,170 L760,190\" />\n  <path id=\"sun-beam-4\" d=\"M620,170 L600,190\" />\n  <path id=\"distant-hills\" d=\"M0,380 Q220,310 460,370 T800,340 L800,430 L0,430 Z\" />\n  <path id=\"river-of-life\" d=\"M400,370 C360,430 460,490 380,600 L440,600 C530,500 420,440 460,370 Z\" />\n  <path id=\"tree-trunk\" d=\"M190,470 Q210,340 180,260 Q230,280 250,250 Q240,350 250,470 Z\" />\n  <path id=\"tree-canopy-1\" d=\"M110,270 Q100,180 180,160 Q210,90 300,120 Q370,160 340,240 Q380,310 290,320 Q200,350 110,270 Z\" />\n  <circle id=\"tree-fruit-1\" cx=\"160\" cy=\"210\" r=\"14\" />\n  <circle id=\"tree-fruit-2\" cx=\"240\" cy=\"170\" r=\"14\" />\n  <circle id=\"tree-fruit-3\" cx=\"280\" cy=\"230\" r=\"14\" />\n  <circle id=\"tree-fruit-4\" cx=\"200\" cy=\"270\" r=\"14\" />\n  <path id=\"gentle-lamb-body\" d=\"M570,430 Q540,430 530,460 Q520,490 550,510 L630,510 Q660,490 650,460 Q640,430 600,430 Z\" />\n  <circle id=\"gentle-lamb-head\" cx=\"535\" cy=\"435\" r=\"22\" />\n  <ellipse id=\"lamb-ear\" cx=\"520\" cy=\"425\" rx=\"8\" ry=\"14\" />\n  <path id=\"ground-left\" d=\"M0,430 L380,430 L350,600 L0,600 Z\" />\n  <path id=\"ground-right\" d=\"M460,430 L800,430 L800,600 L430,600 Z\" />\n</svg>"
+    },
+    {
+      "id": "noahs-ark-rainbow",
+      "title": "Noah's Preserved Vessel & Rainbow Promise",
+      "theme": "Faithfulness, Renewal, and Safety",
+      "suggestedColors": [
+        "#EF4444",
+        "#F97316",
+        "#EAB308",
+        "#22C55E",
+        "#3B82F6",
+        "#8B5CF6"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"rainbow-arc-1\" d=\"M70,390 A330,330 0 0,1 730,390\" fill=\"none\" stroke-width=\"12\" />\n  <path id=\"rainbow-arc-2\" d=\"M90,390 A310,310 0 0,1 710,390\" fill=\"none\" stroke-width=\"12\" />\n  <path id=\"rainbow-arc-3\" d=\"M110,390 A290,290 0 0,1 690,390\" fill=\"none\" stroke-width=\"12\" />\n  <path id=\"rainbow-arc-4\" d=\"M130,390 A270,270 0 0,1 670,390\" fill=\"none\" stroke-width=\"12\" />\n  <path id=\"peaceful-cloud-left\" d=\"M40,390 Q20,340 70,330 Q100,300 150,330 Q190,340 180,390 Z\" />\n  <path id=\"peaceful-cloud-right\" d=\"M620,390 Q600,340 650,320 Q690,290 740,330 Q780,350 760,390 Z\" />\n  <path id=\"ark-hull\" d=\"M220,400 L580,400 L540,490 L260,490 Z\" />\n  <rect id=\"ark-cabin-lower\" x=\"290\" y=\"340\" width=\"220\" height=\"60\" rx=\"4\" />\n  <rect id=\"ark-cabin-upper\" x=\"340\" y=\"300\" width=\"120\" height=\"40\" rx=\"4\" />\n  <rect id=\"ark-window-1\" x=\"360\" y=\"310\" width=\"18\" height=\"18\" />\n  <rect id=\"ark-window-2\" x=\"420\" y=\"310\" width=\"18\" height=\"18\" />\n  <path id=\"ark-roof\" d=\"M330,300 L400,270 L470,300 Z\" />\n  <path id=\"dove-body\" d=\"M380,180 Q410,160 440,190 Q430,210 390,200 Z\" />\n  <path id=\"dove-wing\" d=\"M410,180 Q430,130 460,150 Q440,180 410,180 Z\" />\n  <path id=\"olive-branch\" d=\"M440,190 Q465,190 475,180\" />\n  <ellipse id=\"olive-leaf-1\" cx=\"465\" cy=\"182\" rx=\"4\" ry=\"7\" transform=\"rotate(30 465 182)\" />\n  <path id=\"water-wave-1\" d=\"M0,490 Q100,470 200,490 T400,490 T600,490 T800,490 L800,600 L0,600 Z\" />\n  <path id=\"water-wave-2\" d=\"M0,530 Q120,510 240,530 T480,530 T720,530 T800,530 L800,600 L0,600 Z\" />\n</svg>"
+    },
+    {
+      "id": "lion-and-lamb",
+      "title": "The Friendly Lion, Lamb & Meadow",
+      "theme": "Harmony, Safety, and Kind Fellowship",
+      "suggestedColors": [
+        "#FBBF24",
+        "#F59E0B",
+        "#F3F4F6",
+        "#34D399",
+        "#10B981",
+        "#38BDF8"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"hills\" d=\"M0,350 Q200,310 400,330 T800,310 L800,600 L0,600 Z\" />\n  <path id=\"lion-mane\" d=\"M260,280 Q210,240 230,190 Q280,160 340,180 Q390,160 430,200 Q460,260 410,310 Q420,380 340,390 Q270,380 260,280 Z\" />\n  <ellipse id=\"lion-head\" cx=\"335\" cy=\"285\" rx=\"55\" ry=\"50\" />\n  <circle id=\"lion-eye-l\" cx=\"315\" cy=\"275\" r=\"5\" />\n  <circle id=\"lion-eye-r\" cx=\"355\" cy=\"275\" r=\"5\" />\n  <path id=\"lion-smile\" d=\"M325,305 Q335,315 345,305\" />\n  <path id=\"lion-body\" d=\"M270,380 Q210,400 200,480 L380,480 Q390,440 370,380 Z\" />\n  <path id=\"lion-tail\" d=\"M200,470 Q150,450 140,380 Q130,370 145,370 Q155,390 180,450\" />\n  <ellipse id=\"lamb-body\" cx=\"540\" cy=\"420\" rx=\"75\" ry=\"55\" />\n  <circle id=\"lamb-head\" cx=\"465\" cy=\"385\" r=\"32\" />\n  <ellipse id=\"lamb-ear-l\" cx=\"450\" cy=\"365\" rx=\"7\" ry=\"15\" transform=\"rotate(-30 450 365)\" />\n  <ellipse id=\"lamb-ear-r\" cx=\"485\" cy=\"365\" rx=\"7\" ry=\"15\" transform=\"rotate(30 485 365)\" />\n  <circle id=\"lamb-eye\" cx=\"460\" cy=\"380\" r=\"4\" />\n  <path id=\"lamb-leg-1\" d=\"M495,470 L495,515\" />\n  <path id=\"lamb-leg-2\" d=\"M525,470 L525,515\" />\n  <path id=\"lamb-leg-3\" d=\"M565,470 L565,515\" />\n  <path id=\"lamb-leg-4\" d=\"M595,470 L595,515\" />\n  <path id=\"meadow-flower-1\" d=\"M120,530 Q120,500 130,490 M115,490 C130,470 140,500 115,490\" />\n  <path id=\"meadow-flower-2\" d=\"M680,520 Q685,490 690,480 M675,480 C695,465 705,495 675,480\" />\n</svg>"
+    },
+    {
+      "id": "davids-harp-stars",
+      "title": "David's Shepherd Harp & Starry Night",
+      "theme": "Peace, Worship, and Gentle Watchfulness",
+      "suggestedColors": [
+        "#1E293B",
+        "#38BDF8",
+        "#FDE047",
+        "#D97706",
+        "#94A3B8",
+        "#F8FAFC"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"night-sky\" d=\"M0,0 H800 V430 Q400,390 0,430 Z\" />\n  <path id=\"star-1\" d=\"M140,110 L146,126 L163,127 L149,137 L154,153 L140,143 L126,153 L131,137 L117,127 L134,126 Z\" />\n  <path id=\"star-2\" d=\"M310,80 L314,92 L327,93 L316,101 L320,113 L310,105 L300,113 L304,101 L293,93 L306,92 Z\" />\n  <path id=\"star-3\" d=\"M660,100 L665,114 L680,115 L668,124 L672,138 L660,129 L648,138 L652,124 L640,115 L655,114 Z\" />\n  <path id=\"crescent-moon\" d=\"M510,70 A55,55 0 0,0 555,150 A65,65 0 1,1 510,70 Z\" />\n  <path id=\"harp-frame-outer\" d=\"M420,190 Q300,190 280,310 Q265,420 330,510 L380,510 Q325,430 335,320 Q350,240 430,225 Z\" />\n  <path id=\"harp-soundbox\" d=\"M420,190 L460,220 L400,510 L350,510 Z\" />\n  <line id=\"harp-string-1\" x1=\"330\" y1=\"280\" x2=\"385\" y2=\"480\" />\n  <line id=\"harp-string-2\" x1=\"345\" y1=\"260\" x2=\"400\" y2=\"450\" />\n  <line id=\"harp-string-3\" x1=\"365\" y1=\"240\" x2=\"415\" y2=\"420\" />\n  <line id=\"harp-string-4\" x1=\"390\" y1=\"225\" x2=\"430\" y2=\"390\" />\n  <line id=\"harp-string-5\" x1=\"415\" y1=\"210\" x2=\"445\" y2=\"340\" />\n  <path id=\"shepherd-hills\" d=\"M0,450 Q260,390 520,460 T800,430 L800,600 L0,600 Z\" />\n</svg>"
+    },
+    {
+      "id": "seven-lampstand",
+      "title": "The Seven-Branched Lampstand of Light",
+      "theme": "Guiding Truth, Warmth, and Constant Presence",
+      "suggestedColors": [
+        "#EAB308",
+        "#F59E0B",
+        "#FDE047",
+        "#F97316",
+        "#84CC16",
+        "#FEF08A"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"menorah-base\" d=\"M300,530 L500,530 L470,490 L330,490 Z\" />\n  <rect id=\"center-shaft\" x=\"388\" y=\"190\" width=\"24\" height=\"300\" />\n  <path id=\"inner-branch-pair\" d=\"M330,250 C330,380 470,380 470,250\" fill=\"none\" stroke-width=\"14\" />\n  <path id=\"middle-branch-pair\" d=\"M260,220 C260,430 540,430 540,220\" fill=\"none\" stroke-width=\"14\" />\n  <path id=\"outer-branch-pair\" d=\"M190,190 C190,480 610,480 610,190\" fill=\"none\" stroke-width=\"14\" />\n  <path id=\"flame-1\" d=\"M190,140 Q205,170 190,185 Q175,170 190,140 Z\" />\n  <path id=\"flame-2\" d=\"M260,170 Q275,200 260,215 Q245,200 260,170 Z\" />\n  <path id=\"flame-3\" d=\"M330,200 Q345,230 330,245 Q315,230 330,200 Z\" />\n  <path id=\"flame-4\" d=\"M400,140 Q415,170 400,185 Q385,170 400,140 Z\" />\n  <path id=\"flame-5\" d=\"M470,200 Q485,230 470,245 Q455,230 470,200 Z\" />\n  <path id=\"flame-6\" d=\"M540,170 Q555,200 540,215 Q525,200 540,170 Z\" />\n  <path id=\"flame-7\" d=\"M610,140 Q625,170 610,185 Q595,170 610,140 Z\" />\n  <path id=\"olive-branch-left\" d=\"M120,440 Q150,380 180,450\" />\n  <path id=\"olive-branch-right\" d=\"M680,440 Q650,380 620,450\" />\n</svg>"
+    },
+    {
+      "id": "pentecost-doves-flame",
+      "title": "Pentecost Flame & Many Tongues United",
+      "theme": "Unity, Clear Understanding, and Shared Love",
+      "suggestedColors": [
+        "#EF4444",
+        "#F97316",
+        "#FBBF24",
+        "#60A5FA",
+        "#A78BFA",
+        "#F43F5E"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <circle id=\"globe-center\" cx=\"400\" cy=\"390\" r=\"140\" />\n  <path id=\"meridian-1\" d=\"M400,250 A140,80 0 0,0 400,530\" fill=\"none\" stroke-width=\"3\" />\n  <path id=\"meridian-2\" d=\"M400,250 A140,80 0 0,1 400,530\" fill=\"none\" stroke-width=\"3\" />\n  <line id=\"equator\" x1=\"260\" y1=\"390\" x2=\"540\" y2=\"390\" stroke-width=\"3\" />\n  <path id=\"peace-dove-top\" d=\"M360,150 Q400,100 440,150 Q420,180 400,170 Q380,180 360,150 Z\" />\n  <path id=\"dove-wing-l\" d=\"M380,155 Q330,120 310,160 Q350,175 380,155 Z\" />\n  <path id=\"dove-wing-r\" d=\"M420,155 Q470,120 490,160 Q450,175 420,155 Z\" />\n  <path id=\"flame-tongue-1\" d=\"M230,270 Q245,230 235,210 Q215,245 230,270 Z\" />\n  <path id=\"flame-tongue-2\" d=\"M300,230 Q315,190 305,170 Q285,205 300,230 Z\" />\n  <path id=\"flame-tongue-3\" d=\"M400,205 Q415,165 400,145 Q385,165 400,205 Z\" />\n  <path id=\"flame-tongue-4\" d=\"M500,230 Q515,190 495,170 Q485,205 500,230 Z\" />\n  <path id=\"flame-tongue-5\" d=\"M570,270 Q585,230 565,210 Q555,245 570,270 Z\" />\n  <path id=\"connected-hands-arc\" d=\"M180,480 Q400,570 620,480\" fill=\"none\" stroke-width=\"4\" stroke-dasharray=\"8 8\" />\n</svg>"
+    },
+    {
+      "id": "river-of-life-gates",
+      "title": "The River of Life & Unbarred Open Gates",
+      "theme": "Everlasting Safety, Welcome, and Healing",
+      "suggestedColors": [
+        "#0284C7",
+        "#38BDF8",
+        "#FDE047",
+        "#34D399",
+        "#818CF8",
+        "#FCD34D"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"gate-wall-l\" d=\"M0,150 L250,150 L250,480 L0,480 Z\" />\n  <path id=\"gate-wall-r\" d=\"M550,150 L800,150 L800,480 L550,480 Z\" />\n  <path id=\"open-gate-door-l\" d=\"M250,190 L160,220 L160,470 L250,460 Z\" />\n  <path id=\"open-gate-door-r\" d=\"M550,190 L640,220 L640,470 L550,460 Z\" />\n  <path id=\"arch-top\" d=\"M250,150 Q400,80 550,150\" fill=\"none\" stroke-width=\"8\" />\n  <path id=\"crystal-river\" d=\"M370,180 C360,280 430,370 340,600 L460,600 C550,370 440,280 430,180 Z\" />\n  <path id=\"tree-left-bank\" d=\"M120,380 Q140,290 120,220 Q160,240 170,220 Q170,300 160,380 Z\" />\n  <circle id=\"tree-left-crown\" cx=\"140\" cy=\"180\" r=\"50\" />\n  <path id=\"tree-right-bank\" d=\"M680,380 Q660,290 680,220 Q640,240 630,220 Q630,300 640,380 Z\" />\n  <circle id=\"tree-right-crown\" cx=\"660\" cy=\"180\" r=\"50\" />\n  <circle id=\"sanctuary-light\" cx=\"400\" cy=\"140\" r=\"30\" />\n</svg>"
+    },
+    {
+      "id": "mommy-daddy-baby-family",
+      "title": "Mommy, Daddy, Baby & Caring Family",
+      "theme": "Gentle Care, Safety, and Family Warmth",
+      "suggestedColors": [
+        "#FB7185",
+        "#38BDF8",
+        "#FBBF24",
+        "#4ADE80",
+        "#C084FC",
+        "#94A3B8"
+      ],
+      "svgXml": "<svg viewBox=\"0 0 800 600\" xmlns=\"http://www.w3.org/2000/svg\" stroke=\"#000000\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"#FFFFFF\">\n  <path id=\"home-wall\" d=\"M100,530 L100,280 L400,130 L700,280 L700,530 Z\" />\n  <path id=\"home-roof-trim\" d=\"M80,290 L400,120 L720,290\" fill=\"none\" stroke-width=\"8\" />\n  <circle id=\"daddy-head\" cx=\"280\" cy=\"280\" r=\"40\" />\n  <path id=\"daddy-body\" d=\"M220,500 L220,350 Q280,330 340,350 L340,500 Z\" />\n  <circle id=\"mommy-head\" cx=\"520\" cy=\"290\" r=\"38\" />\n  <path id=\"mommy-body\" d=\"M460,500 L460,360 Q520,340 580,360 L580,500 Z\" />\n  <ellipse id=\"baby-bundle\" cx=\"400\" cy=\"410\" rx=\"42\" ry=\"52\" />\n  <circle id=\"baby-face\" cx=\"400\" cy=\"385\" r=\"22\" />\n  <path id=\"baby-smile\" d=\"M394,394 Q400,402 406,394\" />\n  <path id=\"protective-arm-left\" d=\"M340,380 Q370,410 390,430\" fill=\"none\" stroke-width=\"6\" />\n  <path id=\"protective-arm-right\" d=\"M460,390 Q430,410 410,430\" fill=\"none\" stroke-width=\"6\" />\n  <path id=\"warmth-heart\" d=\"M400,230 C380,200 340,210 340,240 C340,270 400,300 400,300 C400,300 460,270 460,240 C460,210 420,200 400,230 Z\" />\n</svg>"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-early-1",
+      "title": "God Cleans the Garden Path",
+      "targetAge": "Ages 3-5",
+      "theme": "Gentle Renewal and Fresh Growth",
+      "text": "When weeds grow tall and prickly on the garden trail, a good gardener does not break down the flowers. The gardener gently lifts away the prickly thorns so soft green grass can grow, and the baby lambs can walk safely with bare feet. God's care is like that garden broom: it gently moves away hurts and makes everything fresh, clean, and bright for us to play.",
+      "coreValue": "God gently sweeps away what hurts to keep us safe.",
+      "discussionQuestion": "How do you feel when your room is picked up and ready for a cozy story?"
+    },
+    {
+      "id": "story-early-2",
+      "title": "The Ark of Quiet Water",
+      "targetAge": "Ages 3-5",
+      "theme": "Shelter and Safe Promises",
+      "text": "Inside the big wooden vessel, baby birds and sleepy bears were snug and dry. The rain tapped like a soft lullaby against the cedar roof. Noah patted the gentle calves, and everyone had warm grain. When the sun came out, a great rainbow stretched across the sky like an enormous, colorful smile from God, promising that morning always follows every shower.",
+      "coreValue": "God is our secure refuge who always remembers His loving promises.",
+      "discussionQuestion": "What colors do you like best in God's peaceful rainbow?"
+    },
+    {
+      "id": "story-developing-1",
+      "title": "The Good Shepherd's Bedtime Song",
+      "targetAge": "Ages 6-8",
+      "theme": "Trust, Protection, and Peace",
+      "text": "David watched over his little sheep on quiet limestone hills under a blanket of sparkling stars. If a little lamb wandered near thorny brambles, David didn't shout in anger; he reached down with his curved shepherd's crook, lifted the lamb back to the path, and poured soothing oil on its scratched knee. He picked up his harp and sang into the night: 'The Lord is my gentle shepherd; I have everything I need.'",
+      "coreValue": "When we feel small or lost, God guides us back to safety with gentleness.",
+      "discussionQuestion": "What is something kind that helps you feel peaceful when you go to bed?"
+    },
+    {
+      "id": "story-developing-2",
+      "title": "A City with Doors That Never Close",
+      "targetAge": "Ages 6-8",
+      "theme": "Universal Safety and Never-Ending Fellowship",
+      "text": "In ancient times, towns locked their gates when shadows lengthened because people were afraid of wolves and shadows. But John saw a wonderful city built by God where the gates never, ever shut, day or night! Why? Because there was nothing scary left. No night, no tears, and no hurtful words could enter. The crystal river sparkled right down the middle of the street, and twelve kinds of fruit hung sweet and ripe for anyone who was hungry.",
+      "coreValue": "God's true future is full of wide-open welcome and complete safety.",
+      "discussionQuestion": "Why is it wonderful to have friends who welcome everyone with open arms?"
+    },
+    {
+      "id": "story-youth-1",
+      "title": "The Great Restoration: Refining, Not Ruining",
+      "targetAge": "Ages 9-12",
+      "theme": "Restorative Justice vs. Destructive Fear",
+      "text": "Sometimes people read ancient poetry about fire and feel anxious, wondering if God destroys the things we cherish. But wise craftspeople explain the truth: a goldsmith puts tarnished metal into the furnace not to consume the beautiful gold, but to melt away the dull dross and restore its true luster. God never destroys what is true, loving, or good. His renewal clears away only injustice, cruelty, and sickness—healing the creation until the whole earth reflects peace.",
+      "coreValue": "God's justice is healing and corrective, restoring dignity and peace to all creation.",
+      "discussionQuestion": "How is repairing a broken bicycle different from throwing it away?"
+    },
+    {
+      "id": "story-youth-2",
+      "title": "The Feast of Many Tongues",
+      "targetAge": "Ages 9-12",
+      "theme": "Unity Across Differences and Living in Harmony",
+      "text": "On Pentecost morning in Jerusalem, people from dozens of distant lands stood together. Instead of demanding that everyone look or speak identical words, the Holy Spirit gave clear understanding. Each person heard good news in their own home language. Unity in God's family doesn't erase our special songs, cultures, and traditions; it weaves them together into one grand, joyful choir where every voice has an honored place.",
+      "coreValue": "True peace welcomes and celebrates our differences in God's loving kingdom.",
+      "discussionQuestion": "How can our words build bridges of friendship with people from different backgrounds?"
+    }
+  ],
+  "games": {
+    "matchingPairs": [
+      {
+        "id": 1,
+        "symbol": "🕊️",
+        "name": "Peace Dove",
+        "meaning": "Calm promise and hope"
+      },
+      {
+        "id": 2,
+        "symbol": "🌈",
+        "name": "Rainbow",
+        "meaning": "Everlasting faithful covenant"
+      },
+      {
+        "id": 3,
+        "symbol": "🌱",
+        "name": "Olive Sprout",
+        "meaning": "New life starting fresh"
+      },
+      {
+        "id": 4,
+        "symbol": "🐑",
+        "name": "Gentle Lamb",
+        "meaning": "Kindness and quiet trust"
+      },
+      {
+        "id": 5,
+        "symbol": "🦁",
+        "name": "Friendly Lion",
+        "meaning": "Strength acting gently"
+      },
+      {
+        "id": 6,
+        "symbol": "💧",
+        "name": "Living Water",
+        "meaning": "Everlasting refreshment"
+      },
+      {
+        "id": 7,
+        "symbol": "🍞",
+        "name": "Shared Bread",
+        "meaning": "Generosity and family care"
+      },
+      {
+        "id": 8,
+        "symbol": "🕯️",
+        "name": "Golden Lamp",
+        "meaning": "Guiding light in darkness"
+      },
+      {
+        "id": 9,
+        "symbol": "🍇",
+        "name": "Sweet Grapes",
+        "meaning": "Joyful abundant fruit"
+      },
+      {
+        "id": 10,
+        "symbol": "🛡️",
+        "name": "Shield of Faith",
+        "meaning": "Quiet protection and courage"
+      },
+      {
+        "id": 11,
+        "symbol": "👑",
+        "name": "Caring Crown",
+        "meaning": "Leadership that serves others"
+      },
+      {
+        "id": 12,
+        "symbol": "🎶",
+        "name": "Shepherd Harp",
+        "meaning": "Songs of praise and gratitude"
+      }
+    ],
+    "chronologicalQuiz": [
+      {
+        "id": 1,
+        "question": "What did God make first to brighten the early morning sky?",
+        "options": [
+          "Warm Radiant Light",
+          "Tall City Walls",
+          "Steel Bridges",
+          "Stone Roads"
+        ],
+        "correctIndex": 0,
+        "explanation": "God spoke light into being, giving warmth and joy to the beginning of creation."
+      },
+      {
+        "id": 2,
+        "question": "What gentle bird flew back to Noah carrying an olive twig?",
+        "options": [
+          "An Eagle",
+          "A Gentle Dove",
+          "A Seagull",
+          "An Owl"
+        ],
+        "correctIndex": 1,
+        "explanation": "The dove brought back a fresh olive leaf to show the trees were flourishing again."
+      },
+      {
+        "id": 3,
+        "question": "What instrument did David play under the starry sky to bring calm?",
+        "options": [
+          "A Shepherd Harp",
+          "A Brass Trumpet",
+          "A Large Drum",
+          "A Flute"
+        ],
+        "correctIndex": 0,
+        "explanation": "David's gentle harp songs comforted weary hearts and glorified God."
+      },
+      {
+        "id": 4,
+        "question": "What appeared over the travelers on Pentecost to show God's unifying power?",
+        "options": [
+          "Seven Gentle Flames",
+          "A Snowstorm",
+          "Dark Clouds",
+          "Falling Leaves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gentle tongues of light appeared, inspiring people to speak peace to every nation."
+      },
+      {
+        "id": 5,
+        "question": "In the vision of the Holy City, what do the gates do at sunset?",
+        "options": [
+          "They Stay Open Always",
+          "They Lock with Iron Keys",
+          "They Close Halfway",
+          "They Disappear"
+        ],
+        "correctIndex": 0,
+        "explanation": "The gates never close because there is perfect safety, peace, and daylight everywhere."
+      },
+      {
+        "id": 6,
+        "question": "What flows right through the center of the New Jerusalem?",
+        "options": [
+          "A Crystal River of Life",
+          "A Wall of Stone",
+          "A Sea of Mud",
+          "A Dusty Trail"
+        ],
+        "correctIndex": 0,
+        "explanation": "The crystal river flows clear and pure, nourishing trees on both of its banks."
+      },
+      {
+        "id": 7,
+        "question": "How many branches gave light on the golden lampstand in the sanctuary?",
+        "options": [
+          "Seven Lamps",
+          "Three Lamps",
+          "Twelve Lamps",
+          "Ten Lamps"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seven oil lamps burned pure olive oil to signify the fullness of God's wisdom."
+      },
+      {
+        "id": 8,
+        "question": "When God cleanses and refines His world, what is His goal?",
+        "options": [
+          "To Renew and Heal What is Broken",
+          "To Tear Everything Apart",
+          "To Leave It Empty",
+          "To Make People Afraid"
+        ],
+        "correctIndex": 0,
+        "explanation": "God removes only what hurts, bringing healing and new life to all His creation."
+      },
+      {
+        "id": 9,
+        "question": "What animal rests peacefully alongside the gentle lamb in Isaiah's vision?",
+        "options": [
+          "The Friendly Lion",
+          "The Wild Falcon",
+          "The Forest Bear",
+          "The Mountain Elk"
+        ],
+        "correctIndex": 0,
+        "explanation": "The lion and the lamb graze peacefully together in God's holy mountain."
+      },
+      {
+        "id": 10,
+        "question": "What did the wise gardener do with the prickly brambles along the path?",
+        "options": [
+          "Cleared Them Away so Soft Grass Could Grow",
+          "Left Them Alone",
+          "Made More Brambles",
+          "Hid the Gate"
+        ],
+        "correctIndex": 0,
+        "explanation": "The gardener cleared away the briars so children and lambs could walk in comfort."
+      }
+    ],
+    "wordScramble": [
+      {
+        "id": 1,
+        "scrambled": "DENGE",
+        "answer": "EDEN",
+        "hint": "The peaceful garden of flourishing trees"
+      },
+      {
+        "id": 2,
+        "scrambled": "NROWIAB",
+        "answer": "RAINBOW",
+        "hint": "God's colorful arch of faithful promise"
+      },
+      {
+        "id": 3,
+        "scrambled": "PARH",
+        "answer": "HARP",
+        "hint": "David's wooden instrument of quiet songs"
+      },
+      {
+        "id": 4,
+        "scrambled": "VODE",
+        "answer": "DOVE",
+        "hint": "White bird of peace carrying an olive branch"
+      },
+      {
+        "id": 5,
+        "scrambled": "MLBA",
+        "answer": "LAMB",
+        "hint": "Soft, gentle friend resting beside the lion"
+      },
+      {
+        "id": 6,
+        "scrambled": "GHTLI",
+        "answer": "LIGHT",
+        "hint": "Seven warm flames upon the golden stand"
+      },
+      {
+        "id": 7,
+        "scrambled": "VRREI",
+        "answer": "RIVER",
+        "hint": "Clear water of life giving drink to all"
+      },
+      {
+        "id": 8,
+        "scrambled": "TEAGS",
+        "answer": "GATES",
+        "hint": "Open wide all day and night in the city"
+      },
+      {
+        "id": 9,
+        "scrambled": "YAMILF",
+        "answer": "FAMILY",
+        "hint": "Mommy, daddy, and children caring together"
+      },
+      {
+        "id": 10,
+        "scrambled": "EPCFA",
+        "answer": "PEACE",
+        "hint": "Quiet joy where no one makes another afraid"
+      }
+    ],
+    "symbolPaletteGuide": [
+      {
+        "symbol": "☀️ Sun Gold",
+        "colorHex": "#FBBF24",
+        "meaning": "Truth, morning hope, and joyful warmth"
+      },
+      {
+        "symbol": "🌿 Olive Green",
+        "colorHex": "#22C55E",
+        "meaning": "Healing, healthy growth, and renewed earth"
+      },
+      {
+        "symbol": "🌊 Crystal Blue",
+        "colorHex": "#38BDF8",
+        "meaning": "Living water, clarity, and peace"
+      },
+      {
+        "symbol": "🕊️ Pure Linen",
+        "colorHex": "#F8FAFC",
+        "meaning": "Innocence, cleansing, and quiet safety"
+      },
+      {
+        "symbol": "🍇 Royal Purple",
+        "colorHex": "#A855F7",
+        "meaning": "God's kind reign and dignified honor"
+      },
+      {
+        "symbol": "🌸 Rose Blossom",
+        "colorHex": "#FB7185",
+        "meaning": "Gentle love, kindness, and tender care"
+      }
+    ]
+  },
+  "printablePacket": {
+    "title": "Kids Mode Wholesome Activity & Coloring Packet",
+    "instructions": "Print this entire packet or select individual coloring pages using your browser's Print dialog (Ctrl+P / Cmd+P). Every page is optimized for standard 8.5x11 black-and-white paper.",
+    "sections": [
+      {
+        "heading": "Coloring Studio Pages (8 Master Designs)",
+        "bodyHtml": "<p>Each high-contrast page features thick clean contours suitable for crayons, colored pencils, or watercolor markers.</p>"
+      },
+      {
+        "heading": "Values Matching & Symbol Key",
+        "bodyHtml": "<p>Cut out the 12 matching pairs or connect each symbol to its peaceful biblical meaning.</p>"
+      },
+      {
+        "heading": "Word Scramble & Scripture Quiz",
+        "bodyHtml": "<p>Test your knowledge with 10 gentle questions tracing the journey from Eden's quiet garden to the unbarred gates of the City of Peace.</p>"
+      }
+    ]
+  },
+  "adultGuide": {
+    "title": "Parent & Educator Companion: Presenting Scripture with Peace and Reassurance",
+    "summary": "This companion guide explains how Kids Mode presents biblical history with emotional safety, theological integrity, and age-calibrated reassurance.",
+    "pedagogicalPillars": [
+      {
+        "principle": "Renewal Over Destruction",
+        "detail": "When scripture speaks of God clearing away evil, Kids Mode emphasizes restorative pruning—removing what is broken or hurtful so genuine life can flourish. God never destroys what is loving, true, or honorable."
+      },
+      {
+        "principle": "Safety in the Father's Care",
+        "detail": "Scenes featuring the Ark, the Good Shepherd, and the River of Life are anchored in refuge. We emphasize the warmth of God's shelter rather than fear of the storm."
+      },
+      {
+        "principle": "Inclusion and Understanding",
+        "detail": "Pentecost and the New Jerusalem highlight open gates, diverse languages, and universal welcome. We help children celebrate differences as God's deliberate beauty."
+      }
+    ],
+    "conversationPrompts": [
+      "When you think of the Good Shepherd carrying the lamb, what makes you feel safe?",
+      "Why do you think the gates of God's city never need to be locked?",
+      "How can our family practice clearing away unkind words so gentle words have room to grow?"
+    ]
+  }
+}

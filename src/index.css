@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* Class-based dark mode for the whole Trinity: the shell adds .dark on <html>
+   for Veritas 7 and Live With God, and removes it for The Scriptures. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@import "./apps/scriptures/index.css";
+@import "./apps/wellness/index.css";
+@import "./apps/veritas/index.css";
+@import "./shell/shell.css";

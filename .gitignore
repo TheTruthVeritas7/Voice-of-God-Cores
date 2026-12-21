@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dev-dist/
+.env
+.env.local
+data/saved_ledgers/
+data/veritas_uc1_sync_report.json
+*.log

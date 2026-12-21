@@ -1,0 +1,69 @@
+html[data-trinity-app="veritas"],
+html[data-trinity-app="veritas"] body {
+  background-color: #05070b;
+  color: #e5e7eb;
+}
+html[data-trinity-app="scriptures"],
+html[data-trinity-app="scriptures"] body {
+  background-color: #ffffff;
+}
+
+.trinity-bar {
+  position: relative;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.25rem 0.75rem;
+  background: #0b0d12;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  font-family: "Inter", system-ui, sans-serif;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.trinity-bar::-webkit-scrollbar { display: none; }
+.trinity-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 0.5rem;
+  color: #d4af37;
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.trinity-brand img { width: 26px; height: 26px; border-radius: 9999px; }
+.trinity-tab {
+  white-space: nowrap;
+  padding: 0.35rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.trinity-tab:hover { color: #ffffff; border-color: rgba(212, 175, 55, 0.35); }
+.trinity-tab[aria-current="page"] {
+  color: #0b0d12;
+  background: #d4af37;
+}
+.trinity-tab:focus-visible { outline: 2px solid #d4af37; outline-offset: 2px; }
+.trinity-loading {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  color: #94a3b8;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+@media (max-width: 560px) {
+  .trinity-bar { gap: 0.25rem; padding: 0.25rem 0.5rem; }
+  .trinity-brand { margin-right: 0.15rem; }
+  .trinity-brand-text { display: none; }
+  .trinity-tab { padding: 0.35rem 0.6rem; font-size: 0.78rem; }
+}

@@ -20,5 +20,5 @@ Source repos merged unchanged except for the items below. The three original rep
 - Dark mode is set per module: on for Veritas 7 and Live With God, off for The Scriptures.
 
 ## Open items
-- Kids Mode queue `book_116_generation_queue.json` includes Book 116 while the canon map keeps it off by default — decide which is correct.
+- Book 116 decided: optional addition outside the 115-book canon, OFF by default for adults, and excluded from Kids Mode entirely (adult/guardian choice). Kids queue stub removed from `public/`; guarded by `book116Policy.test.ts`. Drive queues updated to match.
 - Choose the production host for `server.ts` before going live.
